@@ -1,0 +1,161 @@
+.taskBoard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem;
+  min-height: 500px;
+}
+
+.taskColumn {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 500px;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+
+.columnHeader h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #495057;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.taskCount {
+  background-color: #dee2e6;
+  color: #495057;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.tasksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 400px;
+}
+
+.draggableTask {
+  cursor: grab;
+  transition: transform 0.2s ease;
+}
+
+.draggableTask:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.taskCard {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid #e9ecef;
+  transition: all 0.2s ease;
+}
+
+.taskCard:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.taskHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.taskTitle {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #212529;
+  margin: 0;
+  flex: 1;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  color: #adb5bd;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.deleteButton:hover {
+  color: #ff6b6b;
+}
+
+.taskDescription {
+  font-size: 0.875rem;
+  color: #868e96;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.taskMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.taskPriority {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.priorityDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.prioritySelect {
+  border: none;
+  background: none;
+  font-size: 0.875rem;
+  color: #495057;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.dueDate {
+  font-size: 0.875rem;
+  color: #868e96;
+}
+
+.assignee {
+  font-size: 0.875rem;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f1f3f5;
+}
+
+.emptyColumn {
+  text-align: center;
+  color: #adb5bd;
+  font-size: 0.875rem;
+  padding: 2rem;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+}

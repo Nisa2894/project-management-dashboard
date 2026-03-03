@@ -1,0 +1,26 @@
+[
+  {
+    "id": "proj-1",
+    "name": "Website Redesign",
+    "description": "Redesign company website with modern UI/UX",
+    "createdAt": "2026-02-15T10:00:00.000Z"
+  },
+  {
+    "id": "proj-2",
+    "name": "Mobile App Development",
+    "description": "Create cross-platform mobile app for customers",
+    "createdAt": "2026-02-18T14:30:00.000Z"
+  },
+  {
+    "id": "proj-3",
+    "name": "API Integration",
+    "description": "Integrate third-party payment gateway",
+    "createdAt": "2026-02-20T09:15:00.000Z"
+  },
+  {
+    "id": "proj-4",
+    "name": "Marketing Campaign",
+    "description": "Q2 digital marketing campaign planning",
+    "createdAt": "2026-02-22T11:45:00.000Z"
+  }
+]

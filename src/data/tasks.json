@@ -1,0 +1,101 @@
+[
+  {
+    "id": "task-1",
+    "projectId": "proj-1",
+    "title": "Create wireframes",
+    "description": "Design initial wireframes for homepage",
+    "status": "Done",
+    "priority": "High",
+    "createdAt": "2026-02-16T09:00:00.000Z",
+    "dueDate": "2026-02-20T18:00:00.000Z",
+    "assignee": "John Doe"
+  },
+  {
+    "id": "task-2",
+    "projectId": "proj-1",
+    "title": "Design UI components",
+    "description": "Create reusable component library",
+    "status": "In Progress",
+    "priority": "High",
+    "createdAt": "2026-02-17T10:30:00.000Z",
+    "dueDate": "2026-02-25T18:00:00.000Z",
+    "assignee": "Jane Smith"
+  },
+  {
+    "id": "task-3",
+    "projectId": "proj-1",
+    "title": "Implement responsive layout",
+    "description": "Make all pages mobile responsive",
+    "status": "Todo",
+    "priority": "Medium",
+    "createdAt": "2026-02-18T14:00:00.000Z",
+    "dueDate": "2026-02-28T18:00:00.000Z",
+    "assignee": "John Doe"
+  },
+  {
+    "id": "task-4",
+    "projectId": "proj-2",
+    "title": "Setup React Native project",
+    "description": "Initialize mobile app with necessary dependencies",
+    "status": "Done",
+    "priority": "High",
+    "createdAt": "2026-02-19T11:00:00.000Z",
+    "dueDate": "2026-02-21T18:00:00.000Z",
+    "assignee": "Mike Johnson"
+  },
+  {
+    "id": "task-5",
+    "projectId": "proj-2",
+    "title": "Design authentication flow",
+    "description": "Create login/signup screens",
+    "status": "In Progress",
+    "priority": "Critical",
+    "createdAt": "2026-02-20T09:30:00.000Z",
+    "dueDate": "2026-02-26T18:00:00.000Z",
+    "assignee": "Jane Smith"
+  },
+  {
+    "id": "task-6",
+    "projectId": "proj-2",
+    "title": "Implement API calls",
+    "description": "Connect to backend services",
+    "status": "Todo",
+    "priority": "High",
+    "createdAt": "2026-02-21T13:45:00.000Z",
+    "dueDate": "2026-03-05T18:00:00.000Z",
+    "assignee": "Mike Johnson"
+  },
+  {
+    "id": "task-7",
+    "projectId": "proj-3",
+    "title": "Research payment gateways",
+    "description": "Compare Stripe, PayPal, and Square",
+    "status": "Done",
+    "priority": "Medium",
+    "createdAt": "2026-02-21T10:00:00.000Z",
+    "dueDate": "2026-02-23T18:00:00.000Z",
+    "assignee": "Sarah Wilson"
+  },
+  {
+    "id": "task-8",
+    "projectId": "proj-3",
+    "title": "Implement Stripe integration",
+    "description": "Add payment processing with Stripe",
+    "status": "In Progress",
+    "priority": "High",
+    "createdAt": "2026-02-22T15:20:00.000Z",
+    "dueDate": "2026-03-01T18:00:00.000Z",
+    "assignee": "Sarah Wilson"
+  },
+  {
+    "id": "task-9",
+    "projectId": "proj-4",
+    "title": "Create social media calendar",
+    "description": "Plan Q2 posts across platforms",
+    "status": "Todo",
+    "priority": "Low",
+    "createdAt": "2026-02-23T09:15:00.000Z",
+    "dueDate": "2026-03-10T18:00:00.000Z",
+    "assignee": "Tom Brown"
+  }
+]
